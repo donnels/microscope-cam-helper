@@ -28,7 +28,7 @@ jobs:
       container_asciidoc: ghcr.io/donnels/asciidoc:main
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       
       - name: pull the containers
         id : pull-containers
